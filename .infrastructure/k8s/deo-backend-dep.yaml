@@ -17,7 +17,7 @@ spec:
       #- name: ghcr-login-secret
       containers:
       - name: deo-backend
-        image: ghcr.io/dannerniklas/deo-webapp-backend:latest
+        image: ghcr.io/jkarder/deo-webapp-ws25-backend:latest
         args: ["--urls", "http://*:3000"]
         ports:
         - containerPort: 3000
